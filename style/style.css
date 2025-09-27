@@ -1,0 +1,77 @@
+body{
+
+margin: auto;
+}
+.menu-bar{
+    background-color: maroon;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 35px;
+    padding: 40px;
+    color: white;
+}
+.logo span{
+    color: gold;
+}
+.menu-bar nav{}
+.menu-bar ul{
+    list-style: none;
+    display: inline-flex;
+    padding: 30px;
+    margin: 0px;
+}
+.menu-bar nav ul li{
+    position: relative;
+}
+.menu-bar nav ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.menu-bar nav ul li:hover .dropdown-bar {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color: black;
+    border-radius: 15px;
+    height: 170px;
+    width: 160px;
+    font-weight: 100;
+}
+.dropdown-bar{
+    display: none;
+}
+.menu-bar nav ul li:hover .dropdown-bar ul{
+    text-align: center;
+    display: block;
+    padding: 10px 5px;
+}
+.menu-bar nav ul li:hover .dropdown-bar ul li{}
+.dropdown-bar ul li a{
+}
+.caret-right{
+    float: right;
+    margin-left: 10px;
+    padding-top: 3px;
+}
+.dropdown-bar-one{
+    display: none;
+}
+.dropdown-bar ul li:hover .dropdown-bar-one{
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 150px;
+    background-color: black;
+    border-radius: 15px;
+    padding: 0 10px;
+    width: 100px;
+}
